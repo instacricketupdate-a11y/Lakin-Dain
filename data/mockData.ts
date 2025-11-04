@@ -1,0 +1,128 @@
+
+import { Friend, Transaction, TransactionDirection, TransactionStatus, TransactionType } from '../types';
+
+export const friendsData: Friend[] = [
+  {
+    id: '1',
+    name: 'Ali Khan',
+    avatarUrl: 'https://picsum.photos/seed/ali/200',
+    phone: '+92 300 1234567',
+    totalSentToFriend: 15500,
+    totalReceivedFromFriend: 7000,
+    outstandingBalance: 8500,
+  },
+  {
+    id: '2',
+    name: 'Fatima Ahmed',
+    avatarUrl: 'https://picsum.photos/seed/fatima/200',
+    phone: '+92 321 7654321',
+    totalSentToFriend: 3000,
+    totalReceivedFromFriend: 8500,
+    outstandingBalance: -5500,
+  },
+  {
+    id: '3',
+    name: 'Zainab Bibi',
+    avatarUrl: 'https://picsum.photos/seed/zainab/200',
+    phone: '+92 333 1122334',
+    totalSentToFriend: 12000,
+    totalReceivedFromFriend: 12000,
+    outstandingBalance: 0,
+  },
+];
+
+export const transactionsData: Transaction[] = [
+  // Transactions for Ali Khan
+  {
+    id: 't1',
+    friendId: '1',
+    amount: 5000,
+    date: '2024-07-20T10:00:00Z',
+    type: TransactionType.ONLINE,
+    direction: TransactionDirection.SENT,
+    description: 'EasyPaisa for lunch',
+    proofUrls: ['https://picsum.photos/seed/proof1/400/300'],
+    status: TransactionStatus.SETTLED,
+  },
+  {
+    id: 't2',
+    friendId: '1',
+    amount: 2000,
+    date: '2024-07-18T14:30:00Z',
+    type: TransactionType.OFFLINE,
+    direction: TransactionDirection.RECEIVED,
+    description: 'Cash payback for movie tickets',
+    proofUrls: [],
+    status: TransactionStatus.SETTLED,
+  },
+  {
+    id: 't3',
+    friendId: '1',
+    amount: 10500,
+    date: '2024-07-15T09:00:00Z',
+    type: TransactionType.PURCHASE,
+    direction: TransactionDirection.SENT,
+    description: 'Shared cost for electronics purchase',
+    proofUrls: ['https://picsum.photos/seed/proof2/400/300', 'https://picsum.photos/seed/proof3/400/300'],
+    status: TransactionStatus.PENDING,
+  },
+  {
+    id: 't4',
+    friendId: '1',
+    amount: 5000,
+    date: '2024-07-10T18:00:00Z',
+    type: TransactionType.SALE,
+    direction: TransactionDirection.RECEIVED,
+    description: 'Sold old phone',
+    proofUrls: ['https://picsum.photos/seed/proof4/400/300'],
+    status: TransactionStatus.SETTLED,
+  },
+
+  // Transactions for Fatima Ahmed
+  {
+    id: 't5',
+    friendId: '2',
+    amount: 3000,
+    date: '2024-07-21T11:00:00Z',
+    type: TransactionType.ONLINE,
+    direction: TransactionDirection.SENT,
+    description: 'JazzCash for dinner',
+    proofUrls: ['https://picsum.photos/seed/proof5/400/300'],
+    status: TransactionStatus.SETTLED,
+  },
+  {
+    id: 't6',
+    friendId: '2',
+    amount: 8500,
+    date: '2024-07-19T13:00:00Z',
+    type: TransactionType.ONLINE,
+    direction: TransactionDirection.RECEIVED,
+    description: 'Payment received for freelance work',
+    proofUrls: ['https://picsum.photos/seed/proof6/400/300'],
+    status: TransactionStatus.SETTLED,
+  },
+
+  // Transactions for Zainab Bibi
+  {
+    id: 't7',
+    friendId: '3',
+    amount: 12000,
+    date: '2024-07-22T19:00:00Z',
+    type: TransactionType.SALE,
+    direction: TransactionDirection.RECEIVED,
+    description: 'Sold graphic tablet',
+    proofUrls: [],
+    status: TransactionStatus.SETTLED,
+  },
+  {
+    id: 't8',
+    friendId: '3',
+    amount: 12000,
+    date: '2024-07-17T12:00:00Z',
+    type: TransactionType.PURCHASE,
+    direction: TransactionDirection.SENT,
+    description: 'Shared gift purchase',
+    proofUrls: ['https://picsum.photos/seed/proof7/400/300'],
+    status: TransactionStatus.SETTLED,
+  },
+];

@@ -1,0 +1,5 @@
+{
+  "name": "PQR Khata – Smart Money Ledger",
+  "description": "A smart money ledger application to track finances with friends, featuring detailed friend history, transaction proofs, and summarized totals.",
+  "requestFramePermissions": []
+}
